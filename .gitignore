@@ -2,5 +2,7 @@
 .venv/
 __pycache__/
 logs/
-*.pyc.deepeval/
+*.pyc
+.deepeval/
+.deepeval-cache/
 .pytest_cache/
